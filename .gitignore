@@ -1,0 +1,21 @@
+# Python caches
+*.pyc
+__pycache__/
+
+# Environment helpers
+.env
+.venv/
+
+# IDE configs
+.vscode/
+.idea/
+
+# OS artifacts
+.DS_Store
+
+# Logs and temp
+*.log
+temp/
+
+# Repo instructions
+AGENTS.md
