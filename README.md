@@ -16,3 +16,12 @@ PulseHarbor is a solo Web3 data extractor built to mimic a scrappy personal proj
 - add real connector stubs for preferred RPC providers
 - provide CLI flags for incremental lessons learned from each scrape
 - capture output in a lightweight SQLite store for personal analytics
+
+## Quick start
+After cloning, spin up the sampler by pointing at one of the alias keys.
+
+```bash
+python bin/run_pulseharbor.py --alias solana --workspace edge_reports
+```
+
+The export lands in `edge_reports/solana/harvest.json` so I can revisit whatever the extractor grabbed later on.
