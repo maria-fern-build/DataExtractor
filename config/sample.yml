@@ -1,0 +1,13 @@
+defaults:
+  feed_alias: ethereum
+  review_notes:
+    - "evening note"
+  workspace: runs
+
+feeds:
+  - alias: ethereum
+    connector: alchemy (simulated)
+    sample_source: docs/notes.md
+  - alias: solana
+    connector: quicknode (mock)
+    sample_source: docs/architecture.md
